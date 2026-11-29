@@ -1,22 +1,17 @@
 # Ehi-Charles Emmanuel Osemudiamen — Portfolio Website
 
-This is a static portfolio website built with HTML and CSS.
+## Publish/update with GitHub
+1. Extract this ZIP on your computer.
+2. Open the repository: `reecemurdki/ehi-charles-portfolio`.
+3. Choose **Add file → Upload files**.
+4. Upload the updated `index.html`, `styles.css`, `Ehi_Charles_Emmanuel_CV.docx`, `Ehi_Charles_Emmanuel_CV.pdf`, and the three image files.
+5. Confirm replacement of files with matching names.
+6. Click **Commit changes**. GitHub Pages will redeploy automatically.
 
-## Preview locally
-1. Extract the ZIP file.
-2. Open `index.html` in a web browser.
+The HTML image paths are set to the repository root to match the file layout currently shown in your repository screenshot.
 
-## Publish with GitHub Pages
-1. Sign in to GitHub and create a new **public** repository, for example `ehi-charles-portfolio`.
-2. Upload the contents of this folder (not the enclosing ZIP) to the repository's root.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. Wait for GitHub Pages to publish the site. The resulting URL will be shown in the Pages settings; it commonly looks like `https://YOUR-USERNAME.github.io/ehi-charles-portfolio/`.
+## CV update
+The CV's Selected Projects section has been rewritten as concise descriptions of work already stated in the supplied CV. Draft instructions have been removed. The CV also includes the published portfolio URL.
 
-## Before publishing
-- Confirm the CV details, dates, locations and contact information.
-- Add the exact EliteBook model and processor generation when known.
-- Keep the computer maintenance project marked **In Progress** until the checks and maintenance are actually completed.
-- Add only projects you have genuinely completed or can demonstrate.
-- Consider whether you want your phone numbers and email publicly visible.
+## Accuracy note
+The Federal Ministry of Youth Development — Help Desk role is listed as Customer Representative in 2026, as supplied. Confirm exact dates and whether the role is current or completed before making further edits.
